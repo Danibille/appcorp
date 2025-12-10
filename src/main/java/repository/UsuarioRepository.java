@@ -11,5 +11,4 @@ import model.Usuario;
 @Repository
 public interface UsuarioRepository extends JpaRepository<Usuario, Integer>, JpaSpecificationExecutor<Usuario> {
     Optional<Usuario> findByEmail(String email);
-
 }

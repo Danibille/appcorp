@@ -4,7 +4,7 @@ import jakarta.persistence.*;
 
 @Entity
 @Table(name = "usuarios")
-public class Usuario extends Entidade{
+public class Usuario extends Pessoa{
     private String email;
     private String senha;
     private boolean ativo;

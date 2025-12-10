@@ -26,6 +26,7 @@ public class GoogleAuthController {
      */
     @PostMapping("/google")
     public ResponseEntity<?> exchangeCodeForToken(@RequestParam("code") String code) {
+        /*
         String tokenEndpoint = "https://oauth2.googleapis.com/token";
 
         // Monta o corpo da requisição
@@ -56,9 +57,13 @@ public class GoogleAuthController {
              * "id_token": "eyJhbGciOiJSUzI1NiIs..."
              * }
              */
+
+
+             /* 
             return ResponseEntity.ok(body);
         } else {
             return ResponseEntity.status(response.getStatusCode()).body("Erro ao obter token do Google");
-        }
+        }*/
+        return ResponseEntity.ok("oi");
     }
 }
